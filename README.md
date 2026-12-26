@@ -1,70 +1,7 @@
-<div align="center">
+<p align="center"><img src="assets/banner.webp" width="100%" align="top" alt="Tuna Akgün: software, design, product"><img src="assets/kat.webp" width="100%" align="top" alt="Kat: a video editor where people and agents share one timeline. Rust, TypeScript, Swift."><img src="assets/forge.webp" width="33.33%" align="top" alt="Forge: a game engine for people and agents. Rust."><a href="https://upvera.co"><img src="assets/upvera.webp" width="33.33%" align="top" alt="Upvera: the build, not just the result. Mobile, web, desktop."></a><img src="assets/anima.webp" width="33.33%" align="top" alt="Anima: fictional identities with a past. Rust, Python."><img src="assets/burnrate.webp" width="33.33%" align="top" alt="Burnrate: a satirical startup simulator for iOS. Swift."><img src="assets/kinema.webp" width="33.33%" align="top" alt="Kinema: a video production engine. Python."><img src="assets/stratum.webp" width="33.33%" align="top" alt="Stratum: a shared layer for the real world. Rust, TypeScript, Python."><img src="assets/tech.webp" width="100%" align="top" alt="Rust, TypeScript, Swift, Python, React, Next.js, Node.js, Postgres, Supabase, Expo, Electron, WebGPU"></p>
 
-<br />
-
-# Tuna Akgün
-
-### Building calm, useful software for the next generation of the web.
-
-<br />
-
-[Upvera](https://upvera.co) · [LinkedIn](https://www.linkedin.com/in/tunaakg%C3%BCn/) · [Email](mailto:admin@upvera.co)
-
-<br />
-<br />
-
-</div>
-
----
-
-## About
-
-I’m a software engineer, product designer, and founder based in İstanbul, Türkiye.
-
-I care about the space where technology, design, and human behavior meet. Currently,
-I’m building **[Upvera](https://upvera.co)** — an independent product studio focused
-on creating simple, thoughtful, and useful digital experiences.
-
-> Complex systems should feel simple to use.
-
----
-
-## Building at Upvera
-
-### Products with purpose.
-
-Upvera is an independent product studio exploring better ways to build and experience software.
-
-[Explore Upvera →](https://upvera.co)
-
----
-
-## Selected work
-
-| Project | Description |
-| --- | --- |
-| **Envy AI** | A personal AI assistant built around natural interaction. |
-| **Socento** | A social platform designed for meaningful interaction. |
-
----
-
-## Craft
-
-Full-stack development · AI tooling · Product design
-
-`TypeScript` `React` `Next.js` `Node.js` `Python` `PostgreSQL`
-
----
-
-<div align="center">
-
-<br />
-
-### Let’s build something meaningful.
-
-[upvera.co](https://upvera.co) · [tuneay@upvera.co](mailto:tuneay@upvera.co)
-
-<br />
-<br />
-
-</div>
+<p align="center">
+  <a href="https://upvera.co">upvera.co</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/tunaakg%C3%BCn/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:tuneay@upvera.co">tuneay@upvera.co</a>
+</p>
